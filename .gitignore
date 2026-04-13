@@ -1,0 +1,17 @@
+# Secrets
+**/.env
+!**/.env.example
+
+# Dependencies
+**/node_modules/
+
+# Common build outputs
+**/build/
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
